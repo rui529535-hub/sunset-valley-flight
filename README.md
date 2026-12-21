@@ -1,5 +1,7 @@
 # Sunset Valley Flight — Ring Run
 
+
+
 An original offline flight game for the make.fun "Make the best flight game" bounty.
 
 Chase view over a procedural sunset valley: river, wheat fields, pine slopes,
@@ -29,3 +31,5 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
 MIT licensed; see LICENSE.
+
+[![make.fun](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200) [![make.fun rank](https://make.fun/badge/best-flight-game-20261220-1200/rui529535-hub/sunset-valley-flight/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200) [![make.fun reward](https://make.fun/badge/best-flight-game-20261220-1200/rui529535-hub/sunset-valley-flight/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200)
